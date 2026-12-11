@@ -48,7 +48,7 @@ section {
 }
 
 #img1 {
-    background-image: url('https://bing.img.run/1920x1080.php');
+    background-image: url('https://uapis.cn/api/v1/image/bing-daily?resolution=1080');
 }
 
 #img2 {
